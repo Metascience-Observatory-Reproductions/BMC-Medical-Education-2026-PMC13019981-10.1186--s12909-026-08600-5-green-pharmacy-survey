@@ -1,0 +1,47 @@
+Column,Description
+Respondent_ID,Unique row identifier
+Age,Years (integer); simulated within 23–65
+Gender,Female/Male (exact counts: 241/139)
+Highest_Qualification,BPharm/PharmD/MSc/PhD (exact)
+Practice_Setting,Community/Hospital (exact)
+Pharmacy_Type,Chain/Independent (exact)
+Years_of_Experience,"<5, 5–10, 11–20, >20 (exact)"
+Prior_Training,Yes/No (exact)
+K1_ImproperDisposal_All,1=Correct;0=Incorrect/Unsure (exact 350/30)
+K2_ReturnToPharmacy,1=Correct;0=Incorrect/Unsure (exact 340/40)
+K3_EcoFriendlyPackaging,1=Correct;0=Incorrect/Unsure (exact 335/45)
+K4_Aware_Guidelines,Yes/No/Unsure (exact 130/155/95)
+K4a_Guideline_Issuer,If K4=Yes: MOH/JPA/MoEnv/Not sure (60/25/10/35); else 'Not applicable'
+A1_Resp_MinimizeImpact,Likert 1–5 (approx mean 4.7)
+A2_Integrate_DailyPractice,Likert 1–5 (approx mean 4.6)
+A3_Mandate_Regs,Likert 1–5 (approx mean 4.6)
+A4_Educate_Patients,Likert 1–5 (approx mean 4.8)
+A5_Worth_HigherCost,Likert 1–5 (approx mean 3.8)
+A6_Reuse_Safe,Likert 1–5 (approx mean 4.1)
+A7_Resp_Others_Reverse,Likert 1–5 (approx mean 2.1; reverse-worded)
+P1_Guidance_to_Patients,Likert 1–5 (approx mean 3.9)
+P2_Separate_ExpiredMeds,Likert 1–5 (approx mean 3.5)
+P3_Collab_TakeBack,Likert 1–5 (approx mean 2.1)
+P4_Use_EcoPackaging,Likert 1–5 (approx mean 3.1)
+P5_Sustainability_Activities,Likert 1–5 (approx mean 1.8)
+P6_Update_Knowledge,Likert 1–5 (approx mean 3.1)
+B_Lack_Guidelines,"1=Selected,0=Not selected (exact 323/57)"
+B_Limited_PatientAwareness,"1=Selected,0=Not selected (exact 265/115)"
+B_Lack_Training,"1=Selected,0=Not selected (exact 285/95)"
+B_Financial_Constraints,"1=Selected,0=Not selected (exact 229/151)"
+B_Lack_InstitutionalSupport,"1=Selected,0=Not selected (exact 209/171)"
+E_Training_Workshops,"1=Selected,0=Not selected (exact 334/46)"
+E_Gov_Regulations,"1=Selected,0=Not selected (exact 342/38)"
+E_Public_Awareness,"1=Selected,0=Not selected (exact 322/58)"
+E_Support_Associations,"1=Selected,0=Not selected (exact 289/91)"
+E_Collab_WasteServices,"1=Selected,0=Not selected (exact 266/114)"
+Rec_Improve_GovPrograms,"1=Selected,0=Not selected; Strategies to improve: Government Regulations & National Programs (n=323)"
+Rec_Improve_JPA_Leadership,"1=Selected,0=Not selected; Strategies: JPA Leadership & Standard Setting (n=296)"
+Rec_Improve_PublicAwareness,"1=Selected,0=Not selected; Strategies: Public Awareness Campaigns (n=266)"
+Rec_Improve_CollabStakeholders,"1=Selected,0=Not selected; Strategies: Collaboration with Stakeholders (n=247)"
+Rec_Edu_Integrate_Curricula,"1=Selected,0=Not selected; Education: Integrate sustainability into curricula (n=342)"
+Rec_Edu_Mandatory_CPD,"1=Selected,0=Not selected; Education: More training/mandatory CPD (n=323)"
+Rec_Role_PatientEducation,"1=Selected,0=Not selected; Role: Patient education & counseling (n=350)"
+Rec_Role_PublicCampaigns,"1=Selected,0=Not selected; Role: Leading public awareness campaigns (n=285)"
+Rec_Role_HealthcareCollab,"1=Selected,0=Not selected; Role: Collaboration within healthcare system (n=266)"
+Rec_Role_Advocacy_JPA,"1=Selected,0=Not selected; Role: Advocacy via JPA (n=228)"
